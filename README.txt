@@ -7,3 +7,4 @@ This line is modified on main and feature-A.
 Reset practice - Commit 1
 Reset practice - Commit 2
 Reset practice - Commit 3
+User 1: Updating the project.
