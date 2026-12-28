@@ -1,1 +1,1 @@
-This is the original line in file.txt.
+This line was modified by User 2 in branch-Y.
