@@ -1,0 +1,4 @@
+My First Git Repository
+
+This is my first practical exercise using Git.
+I am learning how to track changes and manage files using Git.
